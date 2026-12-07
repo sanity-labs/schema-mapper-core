@@ -13,7 +13,7 @@ npm install github:sanity-labs/schema-mapper-core
 This package exports raw TypeScript/JSX — your app's bundler (Vite, etc.) compiles it. You need these peer dependencies installed:
 
 ```bash
-npm install react @xyflow/react @sanity/ui @dagrejs/dagre elkjs react-icons lucide-react class-variance-authority clsx tailwind-merge
+npm install react @xyflow/react @dagrejs/dagre elkjs react-icons lucide-react class-variance-authority clsx tailwind-merge
 ```
 
 ## Usage
